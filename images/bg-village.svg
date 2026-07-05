@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <!-- Roads and villages - top-down 90 degree -->
+  <path d="M0 120 L480 120" stroke="#c8b090" stroke-width="10"/>
+  <path d="M0 360 L480 360" stroke="#c8b090" stroke-width="10"/>
+  <path d="M160 0 L160 480" stroke="#c8b090" stroke-width="8"/>
+  <path d="M320 0 L320 480" stroke="#c8b090" stroke-width="8"/>
+  <path d="M0 0 L480 480" stroke="#d4bc98" stroke-width="6"/>
+  <path d="M480 0 L0 480" stroke="#d4bc98" stroke-width="6"/>
+
+  <!-- village cluster A -->
+  <rect x="175" y="135" width="10" height="10" fill="#f0a0a0"/>
+  <rect x="190" y="130" width="10" height="10" fill="#f0e0a0"/>
+  <rect x="205" y="138" width="10" height="10" fill="#a0c0f0"/>
+  <rect x="182" y="150" width="10" height="10" fill="#f0c0a0"/>
+  <rect x="198" y="148" width="10" height="10" fill="#c0f0a0"/>
+  <rect x="215" y="152" width="10" height="10" fill="#f0a0c0"/>
+
+  <!-- village cluster B -->
+  <rect x="330" y="375" width="10" height="10" fill="#f0e0a0"/>
+  <rect x="345" y="370" width="10" height="10" fill="#a0c0f0"/>
+  <rect x="360" y="378" width="10" height="10" fill="#f0a0a0"/>
+  <rect x="338" y="390" width="10" height="10" fill="#c0f0a0"/>
+  <rect x="352" y="388" width="10" height="10" fill="#f0c0a0"/>
+  <rect x="368" y="392" width="10" height="10" fill="#f0a0c0"/>
+
+  <!-- village cluster C -->
+  <rect x="30" y="30" width="8" height="8" fill="#f0a0a0"/>
+  <rect x="42" y="28" width="8" height="8" fill="#a0c0f0"/>
+  <rect x="54" y="34" width="8" height="8" fill="#f0e0a0"/>
+  <rect x="36" y="44" width="8" height="8" fill="#c0f0a0"/>
+
+  <!-- small pond -->
+  <ellipse cx="400" cy="200" rx="22" ry="16" fill="#88c8e8"/>
+  <ellipse cx="80" cy="420" rx="18" ry="14" fill="#88c8e8"/>
+
+  <!-- wrap roads at edges -->
+  <path d="M0 480 L480 480" stroke="#c8b090" stroke-width="10"/>
+  <path d="M0 0 L480 0" stroke="#c8b090" stroke-width="10"/>
+</svg>
